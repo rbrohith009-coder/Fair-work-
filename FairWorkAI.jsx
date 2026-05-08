@@ -79,10 +79,10 @@ const feedbackKeywords = [
 ];
 
 const teamMembers = [
-  { name: "Arjun Mehta", role: "ML Engineer", icon: "🤖", color: "#a855f7", skills: ["PyTorch", "Scikit-learn", "XGBoost"] },
-  { name: "Priya Sharma", role: "Frontend Developer", icon: "⚡", color: "#3b82f6", skills: ["React", "Tailwind", "Framer"] },
-  { name: "Rahul Verma", role: "Backend Developer", icon: "🔧", color: "#10b981", skills: ["FastAPI", "PostgreSQL", "Docker"] },
-  { name: "Sneha Iyer", role: "Research & Docs", icon: "📚", color: "#f59e0b", skills: ["Data Analysis", "Ethics AI", "Research"] },
+  { name: "Rohith R B", role: "ML Engineer", icon: "🤖", color: "#a855f7", skills: ["PyTorch", "Scikit-learn", "XGBoost"] },
+  { name: "Bhuvan B P", role: "Frontend Developer", icon: "⚡", color: "#3b82f6", skills: ["React", "Tailwind", "Framer"] },
+  { name: "Gambeer Gowda ", role: "Backend Developer", icon: "🔧", color: "#10b981", skills: ["FastAPI", "PostgreSQL", "Docker"] },
+  { name: "Niketh", role: "Research & Docs", icon: "📚", color: "#f59e0b", skills: ["Data Analysis", "Ethics AI", "Research"] },
 ];
 
 const features = [
